@@ -6,14 +6,14 @@ class BlogPost:
         self.__blogContent = None
         self.__config = None
 
-    # Getter and setter for __filepath
+    # Getter and setter for the __filepath
     def get_filepath(self):
         return self.__filepath
 
     def set_filepath(self, filepath):
         self.__filepath = filepath
 
-    # Getter and setter for __blogContent
+    # Getter and setter for the __blogContent
     def get_blog_content(self):
         return self.__blogContent
 
