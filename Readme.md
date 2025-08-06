@@ -140,9 +140,3 @@ jobs:
 2. **Invalid JSON**: Ensure your configuration file contains valid JSON. Use a validator if needed.
 
 3. **Secret Access**: Make sure the GitHub token has the correct permissions to update repository secrets.
-
-
-
----
-
-Created by [Mukund-Tandon](https://github.com/Mukund-Tandon)
